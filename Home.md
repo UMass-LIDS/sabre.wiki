@@ -13,6 +13,8 @@ python3 ../src/sabre.py
 
 ## Custom ABR Algorithms
 
+Sabre can simulate ABR algorithms provided as Python modules. A module should contain a class with the name matching the file name. Two basic examples are included.
+
 ```
 cd sabre/example
 python3 ../src/sabre.py --abr CustomAbr.py --replace CustomReplacement.py
